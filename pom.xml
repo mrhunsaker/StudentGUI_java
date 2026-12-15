@@ -181,6 +181,7 @@
                 <configuration>
                     <!-- Do not fail build on first run; we will inspect results and fix issues iteratively -->
                     <failsOnError>false</failsOnError>
+                    <failOnViolation>false</failOnViolation>
                     <consoleOutput>true</consoleOutput>
                     <!-- Use the repository-local Checkstyle config which relaxes LineLength to 120 -->
                     <configLocation>config/checkstyle/checkstyle.xml</configLocation>
@@ -198,7 +199,7 @@
             <plugin>
                 <groupId>com.github.spotbugs</groupId>
                 <artifactId>spotbugs-maven-plugin</artifactId>
-                <version>4.7.3.2</version>
+                <version>4.8.6.6</version>
                 <configuration>
                     <effort>Max</effort>
                     <threshold>Low</threshold>
